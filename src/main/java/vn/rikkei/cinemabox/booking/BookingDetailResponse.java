@@ -22,9 +22,11 @@ public record BookingDetailResponse(
                 b.getShowtime().getStartTime(),
                 b.getQuantity(),
                 b.getTotalAmount(),
-                b.getStatus().name());
+                b.getStatus());
     }
 }
+
+
 
 
 
